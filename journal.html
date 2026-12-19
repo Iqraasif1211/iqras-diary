@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Journal | Iqra's Diary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Iqra's Diary <span>♡</span></div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="mood.html">Mood</a>
+      <a href="journal.html">My Journal</a>
+      <a href="duas.html">Duas</a>
+      <a href="gratitude.html">Gratitude</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="journal-section">
+
+      <span class="tag">YOUR PERSONAL SPACE</span>
+
+      <h2>Dear Diary...</h2>
+
+      <p>Let your thoughts find a place to rest. ♡</p>
+
+      <textarea
+        id="journal-entry"
+        placeholder="Today I felt... because..."
+        rows="6"
+      ></textarea>
+
+      <button onclick="saveJournalEntry()">
+        Save My Thoughts ♡
+      </button>
+
+      <p id="journal-message"></p>
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

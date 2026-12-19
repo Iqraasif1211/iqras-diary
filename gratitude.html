@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Gratitude | Iqra's Diary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Iqra's Diary <span>♡</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="mood.html">Mood</a>
+      <a href="journal.html">My Journal</a>
+      <a href="duas.html">Duas</a>
+      <a href="gratitude.html">Gratitude</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="gratitude-section">
+      <span class="tag">COUNT YOUR BLESSINGS</span>
+      <h2>My Little Gratitude Corner ♡</h2>
+      <p>What are three things you're grateful for today?</p>
+
+      <textarea id="gratitude-one" placeholder="I am grateful for..." rows="3"></textarea>
+
+      <textarea id="gratitude-two" placeholder="Another thing I appreciate..." rows="3"></textarea>
+
+      <textarea id="gratitude-three" placeholder="One more beautiful thing..." rows="3"></textarea>
+
+      <button onclick="saveGratitude()">Save My Gratitude ♡</button>
+
+      <p id="gratitude-message"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Mood | Iqra's Diary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Iqra's Diary <span>♡</span></div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="mood.html">Mood</a>
+      <a href="journal.html">My Journal</a>
+      <a href="duas.html">Duas</a>
+      <a href="gratitude.html">Gratitude</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="mood-section">
+      <span class="tag">YOUR DAILY CHECK-IN</span>
+      <h2>How are you feeling today?</h2>
+      <p>It's okay to feel whatever you're feeling. ♡</p>
+
+      <div class="mood-options">
+        <button class="mood-btn" onclick="saveMood('Happy')">😊 <span>Happy</span></button>
+        <button class="mood-btn" onclick="saveMood('Okay')">😌 <span>Okay</span></button>
+        <button class="mood-btn" onclick="saveMood('Tired')">😴 <span>Tired</span></button>
+        <button class="mood-btn" onclick="saveMood('Anxious')">🌧️ <span>Anxious</span></button>
+        <button class="mood-btn" onclick="saveMood('Sad')">🌷 <span>Sad</span></button>
+      </div>
+
+      <p id="mood-message" class="mood-message">
+        Choose the mood that feels closest to yours today.
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
